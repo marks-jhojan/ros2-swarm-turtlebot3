@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<!-- Caja ESTATICA con colision (la ve el LiDAR): obstaculo del ensayo 3 de ensayos_fallo.sh -->
+<sdf version="1.6">
+  <model name="caja_obstaculo">
+    <static>true</static>
+    <link name="caja">
+      <pose>0 0 0.2 0 0 0</pose>
+      <collision name="c"><geometry><box><size>0.4 0.4 0.4</size></box></geometry></collision>
+      <visual name="v">
+        <geometry><box><size>0.4 0.4 0.4</size></box></geometry>
+        <material><ambient>0.2 0.2 0.8 1</ambient><diffuse>0.2 0.2 0.8 1</diffuse></material>
+      </visual>
+    </link>
+  </model>
+</sdf>

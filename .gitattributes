@@ -1,0 +1,3 @@
+# Conserva los finales de linea originales de ROS2swarm; los .sh siempre LF
+* -text
+*.sh text eol=lf

@@ -1,0 +1,17 @@
+/**:
+  ros__parameters:
+    # ===== Algoritmo adicional 2: contencion y rodeo de un objetivo fijo =====
+    rodeo_n_robots: 5
+    rodeo_centro: [3.0, 0.0]           # [m] objetivo c (marca visual sin colision en Gazebo)
+    rodeo_radio: 1.2                   # [m] radio deseado R (vecinos a 2R sin(pi/5) = 1.41 m en el anillo)
+    # Control: v_r = -k_r (r - R);  v_t = omega0 R + (k_phi/2)(hueco_delante - hueco_detras)
+    rodeo_k_r: 0.6                     # [1/s] ganancia radial (opcion 14; barrido 0.3 / 0.6 / 1.0)
+    rodeo_k_phi: 0.4                   # [m/(s rad)] consenso de huecos (opcion 15 fuerza 0)
+    rodeo_omega0: 0.05                 # [rad/s] giro comun del anillo (omega0 R = 0.06 m/s > u_min)
+    # Capa uniciclo (la misma del algoritmo 1)
+    rodeo_k_w: 1.5                     # [1/s]
+    rodeo_v_max: 0.20                  # [m/s]
+    rodeo_w_max: 1.5                   # [rad/s]
+    rodeo_u_min: 0.02                  # [m/s] zona muerta
+    rodeo_periodo: 0.1                 # [s] ciclo de control (10 Hz)
+    rodeo_pose_edad_max: 0.5           # [s] una pose mas vieja se considera perdida
